@@ -1,10 +1,10 @@
-# Hi, I'm Anna Ramezoni 👋
+Hey! I'm **Anna Ramezoni**. 👋
 
-**Junior Full Stack Developer** based in Tauranga, New Zealand 🥝
+I'm a junior full stack developer from Brazil 🇧🇷, currently living in Tauranga, New Zealand 🇳🇿.
 
-🌐 **Portfolio:** [annaramezoni.com](https://annaramezoni.com/)
+I'm studying the Full Stack Developer Diploma at Mission Ready HQ, and before moving into tech I worked in horticulture research and taught English. 🥝
 
-I'm studying the Full Stack Developer Diploma at [Mission Ready HQ](https://www.missionreadyhq.com/), building real-world apps with JavaScript, React and Node.js. Before moving into tech, I spent years in horticulture research and orchard management, and before that I taught English in Brazil. I bring the same habits to code: attention to detail, patience with complex systems, and a love of working with a team.
+I'm normally building things around JavaScript, React, Node.js, and AI. 🚀
 
 ## 🛠️ Tech Stack
 
@@ -23,30 +23,6 @@ I'm studying the Full Stack Developer Diploma at [Mission Ready HQ](https://www.
 
 **Ways of working:** Agile/Scrum, team collaboration, code reviews
 
-## 🚀 Featured Projects
-
-### [Z Energy Station Locator](https://github.com/your-username/your-repo)
-
-A station locator app that helps users find nearby Z Energy stations. _(Add your tech stack here.)_
-
-### [Turner's AI Insurance Recommendation App](https://github.com/your-username/your-repo)
-
-A React and Node/Express app that uses the Gemini API to power "Tina", a chatbot that recommends car insurance based on a conversation with the user.
-
-### [Auction Items CLI and API](https://github.com/your-username/your-repo)
-
-A Node.js command-line tool and API for managing auction items, using Commander and Mongoose with MongoDB (seed, delete and search commands).
-
-### [☠️ One Piece – Straw Hat Crew & Bounty Game](https://github.com/your-username/your-repo)
-
-An interactive One Piece-themed website with a Straw Hat crew carousel and a bounty comparison game where you guess which character has the higher bounty and earn points. Built with vanilla JavaScript, HTML5 and CSS3, featuring a responsive layout, flip cards and Fisher-Yates shuffling for random matchups.
-
-## 🌱 Currently
-
-- 📚 Completing the Full Stack Developer Diploma at Mission Ready
-- 🤝 Working on team projects with Jira, Git and GitHub workflows
-- 🤖 Exploring AI integrations in web apps
-
 ## 🌍 Languages
 
 Portuguese (native) · English (fluent) · French (intermediate) · Spanish (conversational)
@@ -58,7 +34,3 @@ Portuguese (native) · English (fluent) · French (intermediate) · Spanish (con
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anna.ramezoni@gmail.com)
 
 I'm open to junior full stack roles in New Zealand. Feel free to reach out!
-
-<!-- Optional: GitHub stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=default)
--->
