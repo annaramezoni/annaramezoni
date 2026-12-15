@@ -1,6 +1,6 @@
 Hey! I'm **Anna Ramezoni**. 👋
 
-I'm a junior full stack developer from Brazil 🇧🇷, currently living in Tauranga, New Zealand 🇳🇿.
+I'm a junior full stack developer from Brazil, currently living in Tauranga, New Zealand 🇳🇿.
 
 I'm studying the Full Stack Developer Diploma at Mission Ready HQ, and before moving into tech I worked in horticulture research and taught English. 🥝
 
@@ -31,6 +31,5 @@ Portuguese (native) · English (fluent) · French (intermediate) · Spanish (con
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://annaramezoni.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anna-ramezoni/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anna.ramezoni@gmail.com)
 
 I'm open to junior full stack roles in New Zealand. Feel free to reach out!
