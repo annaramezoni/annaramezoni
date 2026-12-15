@@ -32,4 +32,4 @@ Portuguese (native) · English (fluent) · French (intermediate) · Spanish (con
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://annaramezoni.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anna-ramezoni/)
 
-I'm open to junior full stack roles in New Zealand. Feel free to reach out!
+I'm open to junior full stack role. Feel free to reach out!
